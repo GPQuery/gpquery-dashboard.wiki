@@ -4,6 +4,10 @@ Welcome to the gpquery-dashboard wiki!
 
 ### AngularJS
 
+GPQuery uses Angular 1.4 with plain Javascript.  
+
+A move towards component-based architecture, version 1.5, and ES6 will be planned for the near future.
+
 Make sure your IDE or text editor loads the `.editorconfig` file, which will take care of coding style.
 
 GPQuery adheres partially to johnpapa's Angular 1 style guide, found [here](https://github.com/johnpapa/angular-styleguide/tree/master/a1).  A few deviances are as follows:
